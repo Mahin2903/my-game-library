@@ -1,0 +1,579 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknowns Battle Ground: PUBG",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/578080/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "ratings": 4.5,
+    "developer": "Krafton",
+    "releaseYear": 2017,
+    "platforms": ["PC","Android","iOS","Xbox","PlayStation"],
+    "multiplayer": true,
+    "engine": "Unreal Engine 4",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"i5-4430","memory":"8GB","graphics":"GTX 960","storage":"40GB"},
+      "recommended": {"os":"Windows 10","processor":"i5-6600K","memory":"16GB","graphics":"GTX 1060","storage":"40GB SSD"}
+    }
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty: Warzone",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1962663/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/warzone",
+    "description": "Warzone is a free-to-play battle royale experience from Call of Duty featuring intense combat and large-scale maps.",
+    "ratings": 4.6,
+    "developer": "Activision",
+    "releaseYear": 2020,
+    "platforms": ["PC","Xbox","PlayStation"],
+    "multiplayer": true,
+    "engine": "IW Engine",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i3-6100","memory":"8GB","graphics":"GTX 960","storage":"125GB"},
+      "recommended": {"os":"Windows 11","processor":"i5-6600K","memory":"16GB","graphics":"GTX 1660","storage":"SSD"}
+    }
+  },
+  {
+    "id": "3",
+    "title": "Fortnite",
+    "coverPhoto": "https://cdnb.artstation.com/p/assets/images/images/006/737/939/large/vitaliy-naymushin-fortnite-keyart-final.jpg?1500907440",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.epicgames.com/fortnite/",
+    "description": "Fortnite is a battle royale game combining shooting, building, and survival in a vibrant world.",
+    "ratings": 4.7,
+    "developer": "Epic Games",
+    "releaseYear": 2017,
+    "platforms": ["PC","Console","Mobile"],
+    "multiplayer": true,
+    "engine": "Unreal Engine 5",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i3","memory":"8GB","graphics":"Intel HD 4000","storage":"30GB"},
+      "recommended": {"os":"Windows 11","processor":"i5","memory":"16GB","graphics":"GTX 960","storage":"SSD"}
+    }
+  },
+  {
+    "id": "4",
+    "title": "Apex Legends",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.ea.com/games/apex-legends",
+    "description": "Apex Legends is a free-to-play hero shooter battle royale set in the Titanfall universe.",
+    "ratings": 4.6,
+    "developer": "Respawn Entertainment",
+    "releaseYear": 2019,
+    "platforms": ["PC","Console","Switch"],
+    "multiplayer": true,
+    "engine": "Source",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"i3-6300","memory":"6GB","graphics":"GTX 640","storage":"60GB"},
+      "recommended": {"os":"Windows 10","processor":"i5","memory":"8GB","graphics":"GTX 970","storage":"SSD"}
+    }
+  },
+  {
+    "id": "5",
+    "title": "Valorant",
+    "coverPhoto": "https://cdnb.artstation.com/p/assets/images/images/071/028/701/large/envar-studio-valorant-final.jpg?1704288950",
+    "category": "FPS",
+    "downloadLink": "https://playvalorant.com/",
+    "description": "Valorant is a tactical 5v5 character-based shooter focused on precise gunplay and strategic abilities.",
+    "ratings": 4.5,
+    "developer": "Riot Games",
+    "releaseYear": 2020,
+    "platforms": ["PC"],
+    "multiplayer": true,
+    "engine": "Unreal Engine 4",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"i3","memory":"4GB","graphics":"GT 730","storage":"20GB"},
+      "recommended": {"os":"Windows 10","processor":"i5","memory":"8GB","graphics":"GTX 1050 Ti","storage":"SSD"}
+    }
+  },
+    {
+    "id": "6",
+    "title": "Counter-Strike 2",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://store.steampowered.com/app/730/",
+    "description": "Counter-Strike 2 is a competitive tactical shooter focused on teamwork and precision.",
+    "ratings": 4.7,
+    "developer": "Valve",
+    "releaseYear": 2023,
+    "platforms": ["PC"],
+    "multiplayer": true,
+    "engine": "Source 2",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-750","memory":"8GB","graphics":"GTX 660","storage":"85GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2060","storage":"SSD"}
+    }
+  },
+  {
+    "id": "7",
+    "title": "Minecraft",
+    "coverPhoto": "https://cdna.artstation.com/p/assets/images/images/019/615/546/large/andre-lang-huynh-minecraft-01c.jpg?1564289578",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Minecraft is a sandbox game that allows players to build, explore, and survive in block-based worlds.",
+    "ratings": 4.8,
+    "developer": "Mojang",
+    "releaseYear": 2011,
+    "platforms": ["PC","Console","Mobile"],
+    "multiplayer": true,
+    "engine": "Java / Bedrock",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"i3","memory":"4GB","graphics":"Intel HD 4000","storage":"2GB"},
+      "recommended": {"os":"Windows 10","processor":"i5","memory":"8GB","graphics":"GTX 700 series","storage":"SSD"}
+    }
+  },
+  {
+    "id": "8",
+    "title": "Grand Theft Auto V",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg",
+    "category": "Open World",
+    "downloadLink": "https://www.rockstargames.com/gta-v",
+    "description": "GTA V is an open-world action-adventure game set in Los Santos.",
+    "ratings": 4.9,
+    "developer": "Rockstar Games",
+    "releaseYear": 2013,
+    "platforms": ["PC","Console"],
+    "multiplayer": true,
+    "engine": "RAGE",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"Core 2 Quad","memory":"4GB","graphics":"GTX 660","storage":"72GB"},
+      "recommended": {"os":"Windows 10","processor":"i5","memory":"8GB","graphics":"GTX 1060","storage":"SSD"}
+    }
+  },
+  {
+    "id": "9",
+    "title": "Red Dead Redemption 2",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg",
+    "category": "Open World",
+    "downloadLink": "https://www.rockstargames.com/reddeadredemption2/",
+    "description": "An epic tale of life in America at the dawn of the modern age.",
+    "ratings": 4.9,
+    "developer": "Rockstar Games",
+    "releaseYear": 2018,
+    "platforms": ["PC","Console"],
+    "multiplayer": true,
+    "engine": "RAGE",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-2500K","memory":"8GB","graphics":"GTX 770","storage":"150GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"12GB","graphics":"GTX 1060","storage":"SSD"}
+    }
+  },
+    {
+    "id": "10",
+    "title": "Elden Ring",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
+    "category": "RPG",
+    "downloadLink": "https://en.bandainamcoent.eu/elden-ring/elden-ring",
+    "description": "Elden Ring is a fantasy action RPG developed by FromSoftware.",
+    "ratings": 4.8,
+    "developer": "FromSoftware",
+    "releaseYear": 2022,
+    "platforms": ["PC","Console"],
+    "multiplayer": true,
+    "engine": "FromSoftware Engine",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-8400","memory":"12GB","graphics":"GTX 1060","storage":"60GB"},
+      "recommended": {"os":"Windows 11","processor":"i7-8700K","memory":"16GB","graphics":"RTX 2070","storage":"SSD"}
+    }
+  },
+  {
+    "id": "11",
+    "title": "The Witcher 3: Wild Hunt",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg",
+    "category": "RPG",
+    "downloadLink": "https://thewitcher.com/en/witcher3",
+    "description": "A story-driven open world RPG set in a visually stunning fantasy universe.",
+    "ratings": 4.9,
+    "developer": "CD Projekt Red",
+    "releaseYear": 2015,
+    "platforms": ["PC","Console","Switch"],
+    "multiplayer": false,
+    "engine": "REDengine 3",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"i5-2500K","memory":"6GB","graphics":"GTX 660","storage":"35GB"},
+      "recommended": {"os":"Windows 10","processor":"i7","memory":"8GB","graphics":"GTX 770","storage":"SSD"}
+    }
+  },
+  {
+    "id": "12",
+    "title": "Cyberpunk 2077",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
+    "category": "RPG",
+    "downloadLink": "https://www.cyberpunk.net/",
+    "description": "An open-world action-adventure story set in Night City.",
+    "ratings": 4.4,
+    "developer": "CD Projekt Red",
+    "releaseYear": 2020,
+    "platforms": ["PC","Console"],
+    "multiplayer": false,
+    "engine": "REDengine 4",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-3570K","memory":"8GB","graphics":"GTX 780","storage":"70GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2060","storage":"SSD"}
+    }
+  },
+  {
+    "id": "13",
+    "title": "League of Legends",
+    "coverPhoto": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/0f97a19f/LoL_ShareImage_1200x630.jpg",
+    "category": "MOBA",
+    "downloadLink": "https://www.leagueoflegends.com/",
+    "description": "A competitive team-based MOBA game with strategic gameplay.",
+    "ratings": 4.6,
+    "developer": "Riot Games",
+    "releaseYear": 2009,
+    "platforms": ["PC"],
+    "multiplayer": true,
+    "engine": "Riot Engine",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"Core 2 Duo","memory":"4GB","graphics":"512MB GPU","storage":"16GB"},
+      "recommended": {"os":"Windows 10","processor":"i5","memory":"8GB","graphics":"GTX 660","storage":"SSD"}
+    }
+  },
+  {
+    "id": "14",
+    "title": "Dota 2",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/570/header.jpg",
+    "category": "MOBA",
+    "downloadLink": "https://store.steampowered.com/app/570/",
+    "description": "Dota 2 is a competitive action-strategy game.",
+    "ratings": 4.7,
+    "developer": "Valve",
+    "releaseYear": 2013,
+    "platforms": ["PC"],
+    "multiplayer": true,
+    "engine": "Source 2",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"Dual Core 2.8GHz","memory":"4GB","graphics":"512MB GPU","storage":"60GB"},
+      "recommended": {"os":"Windows 10","processor":"i5","memory":"8GB","graphics":"GTX 960","storage":"SSD"}
+    }
+  },
+
+  {
+    "id": "15",
+    "title": "FIFA 24",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2195250/header.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/ea-sports-fc",
+    "description": "The latest football simulation game from EA Sports.",
+    "ratings": 4.3,
+    "developer": "EA Sports",
+    "releaseYear": 2023,
+    "platforms": ["PC","Console"],
+    "multiplayer": true,
+    "engine": "Frostbite",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-6600K","memory":"8GB","graphics":"GTX 1050 Ti","storage":"100GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2070","storage":"SSD"}
+    }
+  },
+
+  {
+    "id": "16",
+    "title": "NBA 2K24",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2338770/header.jpg",
+    "category": "Sports",
+    "downloadLink": "https://nba.2k.com/",
+    "description": "Basketball simulation game featuring realistic gameplay.",
+    "ratings": 4.2,
+    "developer": "Visual Concepts",
+    "releaseYear": 2023,
+    "platforms": ["PC","Console"],
+    "multiplayer": true,
+    "engine": "Unreal Engine 5",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5","memory":"8GB","graphics":"GTX 1060","storage":"110GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2070","storage":"SSD"}
+    }
+  },
+    {
+    "id": "17",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://cdna.artstation.com/p/assets/images/images/005/294/628/large/darek-zabrocki-quick-construction-site.jpg?1490009557",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Build your village, train troops, and battle players worldwide.",
+    "ratings": 4.5,
+    "developer": "Supercell",
+    "releaseYear": 2012,
+    "platforms": ["Android","iOS"],
+    "multiplayer": true,
+    "engine": "Unity",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Android 5.0 / iOS 11","processor":"Quad-core","memory":"2GB","graphics":"Adreno 506","storage":"500MB"},
+      "recommended": {"os":"Android 9+ / iOS 14+","processor":"Octa-core","memory":"4GB","graphics":"Adreno 618","storage":"1GB"}
+    }
+  },
+  {
+    "id": "18",
+    "title": "Clash Royale",
+    "coverPhoto": "https://cdnb.artstation.com/p/assets/images/images/066/363/829/large/mooncolony-dark-elixir-key-art-illustration-2-final.jpg?1692723215",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashroyale/",
+    "description": "Real-time multiplayer battles in the Clash universe.",
+    "ratings": 4.4,
+    "developer": "Supercell",
+    "releaseYear": 2016,
+    "platforms": ["Android","iOS"],
+    "multiplayer": true,
+    "engine": "Unity",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Android 5.0 / iOS 11","processor":"Quad-core","memory":"2GB","graphics":"Adreno 506","storage":"500MB"},
+      "recommended": {"os":"Android 9+ / iOS 14+","processor":"Octa-core","memory":"4GB","graphics":"Adreno 618","storage":"1GB"}
+    }
+  },
+  {
+    "id": "19",
+    "title": "Among Us",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/945360/header.jpg",
+    "category": "Party",
+    "downloadLink": "https://www.innersloth.com/games/among-us/",
+    "description": "A multiplayer game of teamwork and betrayal.",
+    "ratings": 4.3,
+    "developer": "Innersloth",
+    "releaseYear": 2018,
+    "platforms": ["PC","Android","iOS","Switch"],
+    "multiplayer": true,
+    "engine": "Unity",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"Intel i3","memory":"4GB","graphics":"Intel HD","storage":"1GB"},
+      "recommended": {"os":"Windows 10","processor":"Intel i5","memory":"8GB","graphics":"GTX 660","storage":"SSD"}
+    }
+  },
+  {
+    "id": "20",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://cdna.artstation.com/p/assets/images/images/063/276/010/large/victoria-zavhorodnia-akbutea-highresscreenshot00078.jpg?1685131703",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "An open-world action RPG with anime-style visuals.",
+    "ratings": 4.6,
+    "developer": "miHoYo",
+    "releaseYear": 2020,
+    "platforms": ["PC","Android","iOS","PlayStation"],
+    "multiplayer": true,
+    "engine": "Unity",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"Intel i5","memory":"8GB","graphics":"GT 1030","storage":"30GB"},
+      "recommended": {"os":"Windows 10","processor":"Intel i7","memory":"16GB","graphics":"GTX 1060","storage":"SSD"}
+    }
+  },
+  {
+    "id": "21",
+    "title": "Resident Evil 4 Remake",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg",
+    "category": "Horror",
+    "downloadLink": "https://www.residentevil.com/re4/",
+    "description": "A survival horror remake of the classic Resident Evil 4.",
+    "ratings": 4.8,
+    "developer": "Capcom",
+    "releaseYear": 2023,
+    "platforms": ["PC","Console"],
+    "multiplayer": false,
+    "engine": "RE Engine",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-7500","memory":"8GB","graphics":"GTX 1050 Ti","storage":"60GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2070","storage":"SSD"}
+    }
+  },
+  {
+    "id": "22",
+    "title": "Hogwarts Legacy",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/990080/header.jpg",
+    "category": "RPG",
+    "downloadLink": "https://www.hogwartslegacy.com/",
+    "description": "An open-world action RPG set in the Wizarding World.",
+    "ratings": 4.5,
+    "developer": "Portkey Games",
+    "releaseYear": 2023,
+    "platforms": ["PC","Console","Switch"],
+    "multiplayer": false,
+    "engine": "Unreal Engine 4",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-6600","memory":"16GB","graphics":"GTX 960","storage":"85GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2060","storage":"SSD"}
+    }
+  },
+  {
+    "id": "23",
+    "title": "God of War",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg",
+    "category": "Action",
+    "downloadLink": "https://www.playstation.com/god-of-war/",
+    "description": "An action-adventure game following Kratos and Atreus.",
+    "ratings": 4.9,
+    "developer": "Santa Monica Studio",
+    "releaseYear": 2018,
+    "platforms": ["PC","PlayStation"],
+    "multiplayer": false,
+    "engine": "Proprietary",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-2500K","memory":"8GB","graphics":"GTX 960","storage":"70GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2060","storage":"SSD"}
+    }
+  },
+  {
+    "id": "24",
+    "title": "Spider-Man Remastered",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1817070/header.jpg",
+    "category": "Action",
+    "downloadLink": "https://www.playstation.com/games/marvels-spider-man-remastered/",
+    "description": "Play as Spider-Man in an open-world New York City.",
+    "ratings": 4.8,
+    "developer": "Insomniac Games",
+    "releaseYear": 2022,
+    "platforms": ["PC","PlayStation"],
+    "multiplayer": false,
+    "engine": "Insomniac Engine",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-4670","memory":"8GB","graphics":"GTX 1060","storage":"75GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2070","storage":"SSD"}
+    }
+  },
+  {
+    "id": "25",
+    "title": "Assassin’s Creed Valhalla",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2208920/header.jpg",
+    "category": "Action RPG",
+    "downloadLink": "https://www.ubisoft.com/game/assassins-creed/valhalla",
+    "description": "Become a legendary Viking warrior in England’s dark ages.",
+    "ratings": 4.4,
+    "developer": "Ubisoft",
+    "releaseYear": 2020,
+    "platforms": ["PC","Console"],
+    "multiplayer": false,
+    "engine": "Anvil Engine",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-4460","memory":"8GB","graphics":"GTX 960","storage":"50GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2060","storage":"SSD"}
+    }
+  },
+  {
+    "id": "26",
+    "title": "Far Cry 6",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2369390/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.ubisoft.com/game/far-cry/far-cry-6",
+    "description": "Fight for freedom in a tropical open-world dictatorship.",
+    "ratings": 4.2,
+    "developer": "Ubisoft",
+    "releaseYear": 2021,
+    "platforms": ["PC","Console"],
+    "multiplayer": true,
+    "engine": "Dunia Engine",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-4460","memory":"8GB","graphics":"GTX 960","storage":"60GB"},
+      "recommended": {"os":"Windows 11","processor":"i7","memory":"16GB","graphics":"RTX 2060","storage":"SSD"}
+    }
+  },
+  {
+    "id": "27",
+    "title": "Battlefield 2042",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1517290/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-2042",
+    "description": "A first-person shooter with large-scale multiplayer battles.",
+    "ratings": 4.1,
+    "developer": "EA DICE",
+    "releaseYear": 2021,
+    "platforms": ["PC","Console"],
+    "multiplayer": true,
+    "engine": "Frostbite",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 10","processor":"i5-6600K","memory":"8GB","graphics":"GTX 1050 Ti","storage":"100GB"},
+      "recommended": {"os":"Windows 11","processor":"i7-9700K","memory":"16GB","graphics":"RTX 2070","storage":"SSD"}
+    }
+  },
+  {
+    "id": "28",
+    "title": "Roblox",
+    "coverPhoto": "https://cdnb.artstation.com/p/assets/images/images/074/466/163/large/himasters-ferarri-white.jpg?1712142553",
+    "category": "Sandbox",
+    "downloadLink": "https://www.roblox.com/",
+    "description": "An online platform where users create and play games.",
+    "ratings": 4.4,
+    "developer": "Roblox Corporation",
+    "releaseYear": 2006,
+    "platforms": ["PC","Android","iOS","Console"],
+    "multiplayer": true,
+    "engine": "Roblox Engine",
+    "priceType": "Free",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"1.6GHz CPU","memory":"1GB","graphics":"DirectX 9 compatible","storage":"200MB"},
+      "recommended": {"os":"Windows 10","processor":"Intel i5","memory":"4GB","graphics":"GTX 660","storage":"1GB"}
+    }
+  },
+  {
+    "id": "29",
+    "title": "Terraria",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg",
+    "category": "Sandbox",
+    "downloadLink": "https://terraria.org/",
+    "description": "A 2D sandbox adventure game full of exploration and crafting.",
+    "ratings": 4.8,
+    "developer": "Re-Logic",
+    "releaseYear": 2011,
+    "platforms": ["PC","Console","Mobile"],
+    "multiplayer": true,
+    "engine": "Proprietary",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Windows 7","processor":"Dual Core 2.0GHz","memory":"2GB","graphics":"256MB GPU","storage":"200MB"},
+      "recommended": {"os":"Windows 10","processor":"Intel i5","memory":"4GB","graphics":"GTX 660","storage":"500MB"}
+    }
+  },
+  {
+    "id": "30",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "coverPhoto": "https://cdna.artstation.com/p/assets/images/images/005/233/168/large/fabian-rensch-breathofthewild-1300px.jpg?1489512358",
+    "category": "Adventure",
+    "downloadLink": "https://www.zelda.com/breath-of-the-wild/",
+    "description": "An open-world adventure game set in the kingdom of Hyrule.",
+    "ratings": 4.9,
+    "developer": "Nintendo",
+    "releaseYear": 2017,
+    "platforms": ["Nintendo Switch","Wii U"],
+    "multiplayer": false,
+    "engine": "Nintendo Engine",
+    "priceType": "Paid",
+    "systemRequirements": {
+      "minimum": {"os":"Nintendo Switch","processor":"Custom Tegra","memory":"4GB","graphics":"Integrated GPU","storage":"14GB"},
+      "recommended": {"os":"Nintendo Switch","processor":"Custom Tegra","memory":"4GB","graphics":"Integrated GPU","storage":"14GB"}
+    }
+  }
+]
+
+
+
+
+

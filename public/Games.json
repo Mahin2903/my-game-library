@@ -1,0 +1,304 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknowns Battle Ground: PUBG",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/578080/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty: Warzone",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1962663/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/warzone",
+    "description": "Warzone is a free-to-play battle royale experience from Call of Duty featuring intense combat and large-scale maps.",
+    "ratings": "4.6",
+    "developer": "Activision"
+  },
+  {
+    "id": "3",
+    "title": "Fortnite",
+    "coverPhoto": "https://cdnb.artstation.com/p/assets/images/images/006/737/939/large/vitaliy-naymushin-fortnite-keyart-final.jpg?1500907440",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.epicgames.com/fortnite/",
+    "description": "Fortnite is a battle royale game combining shooting, building, and survival in a vibrant world.",
+    "ratings": "4.7",
+    "developer": "Epic Games"
+  },
+  {
+    "id": "4",
+    "title": "Apex Legends",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.ea.com/games/apex-legends",
+    "description": "Apex Legends is a free-to-play hero shooter battle royale set in the Titanfall universe.",
+    "ratings": "4.6",
+    "developer": "Respawn Entertainment"
+  },
+  {
+    "id": "5",
+    "title": "Valorant",
+    "coverPhoto": "https://cdnb.artstation.com/p/assets/images/images/071/028/701/large/envar-studio-valorant-final.jpg?1704288950",
+    "category": "FPS",
+    "downloadLink": "https://playvalorant.com/",
+    "description": "Valorant is a tactical 5v5 character-based shooter focused on precise gunplay and strategic abilities.",
+    "ratings": "4.5",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "6",
+    "title": "Counter-Strike 2",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/730/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://store.steampowered.com/app/730/",
+    "description": "Counter-Strike 2 is a competitive tactical shooter focused on teamwork and precision.",
+    "ratings": "4.7",
+    "developer": "Valve"
+  },
+  {
+    "id": "7",
+    "title": "Minecraft",
+    "coverPhoto": "https://cdna.artstation.com/p/assets/images/images/019/615/546/large/andre-lang-huynh-minecraft-01c.jpg?1564289578",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Minecraft is a sandbox game that allows players to build, explore, and survive in block-based worlds.",
+    "ratings": "4.8",
+    "developer": "Mojang"
+  },
+  {
+    "id": "8",
+    "title": "Grand Theft Auto V",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/271590/header.jpg",
+    "category": "Open World",
+    "downloadLink": "https://www.rockstargames.com/gta-v",
+    "description": "GTA V is an open-world action-adventure game set in Los Santos.",
+    "ratings": "4.9",
+    "developer": "Rockstar Games"
+  },
+  {
+    "id": "9",
+    "title": "Red Dead Redemption 2",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1174180/header.jpg",
+    "category": "Open World",
+    "downloadLink": "https://www.rockstargames.com/reddeadredemption2/",
+    "description": "An epic tale of life in America at the dawn of the modern age.",
+    "ratings": "4.9",
+    "developer": "Rockstar Games"
+  },
+  {
+    "id": "10",
+    "title": "Elden Ring",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg",
+    "category": "RPG",
+    "downloadLink": "https://en.bandainamcoent.eu/elden-ring/elden-ring",
+    "description": "Elden Ring is a fantasy action RPG developed by FromSoftware.",
+    "ratings": "4.8",
+    "developer": "FromSoftware"
+  },
+
+  {
+    "id": "11",
+    "title": "The Witcher 3: Wild Hunt",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg",
+    "category": "RPG",
+    "downloadLink": "https://thewitcher.com/en/witcher3",
+    "description": "A story-driven open world RPG set in a visually stunning fantasy universe.",
+    "ratings": "4.9",
+    "developer": "CD Projekt Red"
+  },
+  {
+    "id": "12",
+    "title": "Cyberpunk 2077",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
+    "category": "RPG",
+    "downloadLink": "https://www.cyberpunk.net/",
+    "description": "An open-world action-adventure story set in Night City.",
+    "ratings": "4.4",
+    "developer": "CD Projekt Red"
+  },
+  {
+    "id": "13",
+    "title": "League of Legends",
+    "coverPhoto": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/0f97a19f/LoL_ShareImage_1200x630.jpg",
+    "category": "MOBA",
+    "downloadLink": "https://www.leagueoflegends.com/",
+    "description": "A competitive team-based MOBA game with strategic gameplay.",
+    "ratings": "4.6",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "14",
+    "title": "Dota 2",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/570/header.jpg",
+    "category": "MOBA",
+    "downloadLink": "https://store.steampowered.com/app/570/",
+    "description": "Dota 2 is a competitive action-strategy game.",
+    "ratings": "4.7",
+    "developer": "Valve"
+  },
+  {
+    "id": "15",
+    "title": "FIFA 24",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2195250/header.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.ea.com/games/ea-sports-fc",
+    "description": "The latest football simulation game from EA Sports.",
+    "ratings": "4.3",
+    "developer": "EA Sports"
+  },
+  {
+    "id": "16",
+    "title": "NBA 2K24",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2338770/header.jpg",
+    "category": "Sports",
+    "downloadLink": "https://nba.2k.com/",
+    "description": "Basketball simulation game featuring realistic gameplay.",
+    "ratings": "4.2",
+    "developer": "Visual Concepts"
+  },
+  {
+    "id": "17",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://cdna.artstation.com/p/assets/images/images/005/294/628/large/darek-zabrocki-quick-construction-site.jpg?1490009557",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Build your village, train troops, and battle players worldwide.",
+    "ratings": "4.5",
+    "developer": "Supercell"
+  },
+  {
+    "id": "18",
+    "title": "Clash Royale",
+    "coverPhoto": "https://cdnb.artstation.com/p/assets/images/images/066/363/829/large/mooncolony-dark-elixir-key-art-illustration-2-final.jpg?1692723215",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashroyale/",
+    "description": "Real-time multiplayer battles in the Clash universe.",
+    "ratings": "4.4",
+    "developer": "Supercell"
+  },
+  {
+    "id": "19",
+    "title": "Among Us",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/945360/header.jpg",
+    "category": "Party",
+    "downloadLink": "https://www.innersloth.com/games/among-us/",
+    "description": "A multiplayer game of teamwork and betrayal.",
+    "ratings": "4.3",
+    "developer": "Innersloth"
+  },
+  {
+    "id": "20",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://cdna.artstation.com/p/assets/images/images/063/276/010/large/victoria-zavhorodnia-akbutea-highresscreenshot00078.jpg?1685131703",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "An open-world action RPG with anime-style visuals.",
+    "ratings": "4.6",
+    "developer": "miHoYo"
+  },
+
+  {
+    "id": "21",
+    "title": "Resident Evil 4 Remake",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2050650/header.jpg",
+    "category": "Horror",
+    "downloadLink": "https://www.residentevil.com/re4/",
+    "description": "A survival horror remake of the classic Resident Evil 4.",
+    "ratings": "4.8",
+    "developer": "Capcom"
+  },
+  {
+    "id": "22",
+    "title": "Hogwarts Legacy",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/990080/header.jpg",
+    "category": "RPG",
+    "downloadLink": "https://www.hogwartslegacy.com/",
+    "description": "An open-world action RPG set in the Wizarding World.",
+    "ratings": "4.5",
+    "developer": "Portkey Games"
+  },
+  {
+    "id": "23",
+    "title": "God of War",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1593500/header.jpg",
+    "category": "Action",
+    "downloadLink": "https://www.playstation.com/god-of-war/",
+    "description": "An action-adventure game following Kratos and Atreus.",
+    "ratings": "4.9",
+    "developer": "Santa Monica Studio"
+  },
+  {
+    "id": "24",
+    "title": "Spider-Man Remastered",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1817070/header.jpg",
+    "category": "Action",
+    "downloadLink": "https://www.playstation.com/games/marvels-spider-man-remastered/",
+    "description": "Play as Spider-Man in an open-world New York City.",
+    "ratings": "4.8",
+    "developer": "Insomniac Games"
+  },
+  {
+    "id": "25",
+    "title": "Assassin’s Creed Valhalla",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2208920/header.jpg",
+    "category": "Action RPG",
+    "downloadLink": "https://www.ubisoft.com/game/assassins-creed/valhalla",
+    "description": "Become a legendary Viking warrior in England’s dark ages.",
+    "ratings": "4.4",
+    "developer": "Ubisoft"
+  },
+  {
+    "id": "26",
+    "title": "Far Cry 6",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/2369390/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.ubisoft.com/game/far-cry/far-cry-6",
+    "description": "Fight for freedom in a tropical open-world dictatorship.",
+    "ratings": "4.2",
+    "developer": "Ubisoft"
+  },
+  {
+    "id": "27",
+    "title": "Battlefield 2042",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/1517290/header.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.ea.com/games/battlefield/battlefield-2042",
+    "description": "A first-person shooter with large-scale multiplayer battles.",
+    "ratings": "4.1",
+    "developer": "EA DICE"
+  },
+  {
+    "id": "28",
+    "title": "Roblox",
+    "coverPhoto": "https://cdnb.artstation.com/p/assets/images/images/074/466/163/large/himasters-ferarri-white.jpg?1712142553",
+    "category": "Sandbox",
+    "downloadLink": "https://www.roblox.com/",
+    "description": "An online platform where users create and play games.",
+    "ratings": "4.4",
+    "developer": "Roblox Corporation"
+  },
+  {
+    "id": "29",
+    "title": "Terraria",
+    "coverPhoto": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg",
+    "category": "Sandbox",
+    "downloadLink": "https://terraria.org/",
+    "description": "A 2D sandbox adventure game full of exploration and crafting.",
+    "ratings": "4.8",
+    "developer": "Re-Logic"
+  },
+  {
+    "id": "30",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "coverPhoto": "https://cdna.artstation.com/p/assets/images/images/005/233/168/large/fabian-rensch-breathofthewild-1300px.jpg?1489512358",
+    "category": "Adventure",
+    "downloadLink": "https://www.zelda.com/breath-of-the-wild/",
+    "description": "An open-world adventure game set in the kingdom of Hyrule.",
+    "ratings": "4.9",
+    "developer": "Nintendo"
+  }
+]
